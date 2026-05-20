@@ -1,0 +1,25 @@
+# ── Python Backend ──
+backend/venv/
+backend/__pycache__/
+backend/*.pyc
+backend/sessions/          # WhatsApp browser session data (sensitive!)
+backend/uploads/           # Uploaded CSV files
+backend/database.sqlite    # Local SQLite DB (will be auto-created)
+backend/.env               # Secret keys / config
+
+# ── Node / React Frontend ──
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# ── OS / Editor ──
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── Logs ──
+*.log
+npm-debug.log*
